@@ -4,6 +4,8 @@ A city to walk, drive and get into trouble in, one district at a time.
 
 **Nothing to play yet.** The project opens, the checks run and the first tasks are waiting.
 
+**[Open the latest version in your browser](https://insert-fork.github.io/open-city/).** It updates every time a change is accepted. For now it only shows a start screen.
+
 ## First version
 
 One district you can walk and drive through. In the first version you can:
