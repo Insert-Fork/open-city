@@ -1,5 +1,5 @@
 {
-  "repo": "formula-racing",
+  "repo": "open-city",
   "milestones": [
     {
       "title": "Core",
@@ -7,51 +7,51 @@
       "note": "Part of the first version. Comment here before you start, so nobody else does the same work.",
       "tasks": [
         {
-          "title": "Drive a simple car on a flat surface",
-          "what": "A box with four wheels is enough. Steering, throttle and brake, with a camera that follows.",
-          "done": "You can drive around, stop and turn with a keyboard without the car flipping or shaking.",
+          "title": "Walk around with a camera that follows",
+          "what": "A simple figure that walks, runs and jumps, with a camera that doesn't go through walls.",
+          "done": "You can walk around a test area and the camera never loses you.",
           "labels": [
             "help wanted"
           ]
         },
         {
-          "title": "Gamepad and steering wheel support",
-          "what": "Analog steering, throttle and brake, with a setting for dead zone and steering range.",
-          "done": "A gamepad and a wheel with pedals both work, and you can swap between them without restarting.",
+          "title": "Get in and out of a car",
+          "what": "Walk up to a car, get in, drive and get out again.",
+          "done": "You can do it ten times in a row without getting stuck or falling through the ground.",
           "labels": []
         },
         {
-          "title": "Tyre grip, braking and weight transfer",
-          "what": "Tyres should lose grip gradually, and weight should move when you brake, accelerate and turn.",
-          "done": "Braking too late makes you run wide, and tests cover stopping distance and top cornering speed.",
-          "labels": []
-        },
-        {
-          "title": "Model an original single-seater",
-          "what": "Our own design, with no real team, sponsor or existing car. Wheels have to be separate objects.",
-          "done": "A .glb of the car is in the game, with a .blend source and wheels that turn and steer.",
+          "title": "Design the first district",
+          "what": "An original neighbourhood of a few blocks, with a place people will remember. Start with plain boxes.",
+          "done": "You can walk and drive every street, and find your way without a map.",
           "labels": [
             "good first issue"
           ]
         },
         {
-          "title": "Design the first circuit",
-          "what": "An original circuit with a fast straight, a slow corner and one corner people will argue about.",
-          "done": "You can drive a full lap without getting stuck, and it has kerbs and run-off areas.",
+          "title": "Traffic that stops at red lights",
+          "what": "Cars that follow the road, keep their distance and respect the lights.",
+          "done": "Twenty cars drive for ten minutes without a pile-up, and a test covers stopping at a red light.",
+          "labels": []
+        },
+        {
+          "title": "People on the street",
+          "what": "People who walk around and react when a car or a fight gets close.",
+          "done": "They use the pavement, cross the road and get out of your way.",
+          "labels": []
+        },
+        {
+          "title": "Model original cars and buildings",
+          "what": "A small set with one style. No real brands or buildings copied from another game.",
+          "done": "Three cars and five building pieces are in the game, with their .blend sources.",
           "labels": [
             "good first issue"
           ]
         },
         {
-          "title": "Lap times and a ghost of your best lap",
-          "what": "Count laps fairly, show the current and best times, and replay the best lap as a ghost.",
-          "done": "Cutting the circuit doesn't count, the best lap survives a restart, and tests cover both.",
-          "labels": []
-        },
-        {
-          "title": "Engine and tyre sound",
-          "what": "Engine sound that follows the revs, and tyres you can hear before they let go.",
-          "done": "You can tell you're about to lose grip with your eyes closed, and every sound has a clear license.",
+          "title": "The first mission",
+          "what": "A start, a problem and an ending, in under ten minutes.",
+          "done": "Someone who has never seen the game can finish it without help.",
           "labels": [
             "good first issue"
           ]
@@ -72,21 +72,21 @@
       "note": "An idea for after the first version. Add a 👍 if you want it, and the most voted ones go first.",
       "tasks": [
         {
-          "title": "Rain",
-          "what": "A wet circuit with less grip and a line that dries.",
-          "done": "Wet and dry laps need different driving.",
+          "title": "A second district",
+          "what": "Somewhere that feels different from the first one.",
+          "done": "You can drive between both without a loading screen.",
           "labels": []
         },
         {
-          "title": "Race against other cars",
-          "what": "Cars controlled by the game that follow the circuit and leave you room.",
-          "done": "You can finish a five-lap race against five cars.",
+          "title": "Police who chase you",
+          "what": "A chase that starts for a reason and that you can get away from.",
+          "done": "You can explain why it started and how you escaped.",
           "labels": []
         },
         {
-          "title": "Circuit editor",
-          "what": "Let people draw their own circuit and share it as a file.",
-          "done": "Someone can open and race a circuit made by another person.",
+          "title": "Day and night",
+          "what": "Light, traffic and people that change with the time.",
+          "done": "The district feels different at noon and at midnight.",
           "labels": []
         }
       ]
